@@ -51,7 +51,3 @@ math = false #Set to true in frontmatter whenever needed
   #  type = "newsletter-sidebar"
   [[widgets.worldPage]]
     type = "kofi-button"
-
-# FOOTER
-[footer]
-  customText = '<a href="/ai-disclosure/">AI disclosure</a>'
