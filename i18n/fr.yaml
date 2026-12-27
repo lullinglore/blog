@@ -75,11 +75,14 @@ search:
         other: "#PAGES_COUNT pages (#TIME_SECONDS secondes)"
 
 footer:
+    aiDisclosure:
+        other: Divulgation relative à l'IA
+
     builtWith:
-        other: Généré avec {{ .Generator }}
+        other: Site créé avec ♥ avec {{ .Generator }}
 
     designedBy:
-        other: Thème {{ .Theme }} conçu par {{ .DesignedBy }}
+        other: Thème {{ .Theme }} conçu par {{ .DesignedBy }} ∙ Modifié par Lulling
 
 # TAXONOMIES
 categories:

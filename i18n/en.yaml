@@ -76,11 +76,14 @@ search:
         other: "#PAGES_COUNT pages (#TIME_SECONDS seconds)"
 
 footer:
+    aiDisclosure:
+        other: AI disclosure
+
     builtWith:
         other: Built with ♥ with {{ .Generator }}
 
     designedBy:
-        other: Theme {{ .Theme }} designed by {{ .DesignedBy }} / Modified by Lulling
+        other: Theme {{ .Theme }} designed by {{ .DesignedBy }} ∙ Modified by Lulling
 
 # TAXONOMIES
 topics:
