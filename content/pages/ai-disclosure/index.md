@@ -3,6 +3,8 @@ title: 'AI disclosure'
 url: "ai-disclosure"
 ---
 
+# AI disclosure
+
 This page describes how I use LLMs (aka AI) to help me in my creative work, with details on which pieces of my published works are mine and which are LLM-assisted, as well as what kind of usage I am NOT making with it.
 
 To start off, **I do not and never plan on using AI to generate or edit images, videos or sound**, at any point during the making of my art, even if only for inspiration. My usage of AI is strictly scoped to text (I mostly use Claude Code).
@@ -11,13 +13,12 @@ In general, I use LLMs either as a tool for mechanical tasks such as formatting 
 
 They aren't even allowed to write or edit anything in my Obsidian vault. Before AI was a thing, I would already forbid myself from clipping articles or copy-pasting text from the internet into it, because it has to stay my own words and ideas. At the time of writing it's 2.3k text notes I created myself over the last five years, and counting; spanning personal journaling, project management/task notes, and atomic notes for random stuff I learnt, with the biggest share going of course to my worldbuilding and story files. I'm not about to let any AI loose in there while I'm still breathing.
 
-*What this means for my published works, concretely*
-
+## What this means for my published works, concretely
 **Things I use LLMs for that go into the work I publish:**
 - **Mechanical organization, formatting and summarization:** whether that be structuring a messy stream of consciousness write-up of a long idea, reworking an old note whose structure or formatting needs to be brought up to the newest standard, or a quick scan of my worldbuilding notes to check whether a certain concept already exists in some shape or form; these do not generate any actual content, only rework or report on existing text
 - **Very specific iteration over a piece of text:** usually a sentence I know is wrong, or not good enough, or just slightly off but need to bounce ideas around to be able to fix it
 - **Finding the perfect names:** I love to use real-world names or deriving names from real language because it's a perfect opportunity to add additional story and flavor to the thing being named; I'll first ask the LLM to give me a selection based on the thing's canon in-world origin and existing notes about it in my vault, then keep refining and iterating for many turns until I find the perfect one
-- **Bouncing ideas around:** when i hit a wall in worldbuilding or story development, I'd expose my problem to the LLM and we'd iterate on a solution together; in 90% of the times, they surface the perfect solution from my own notes, usually notes I had totally forgotten about (which is one of the reasons I enjoy polling my vault's LLM so much, and one of the reasons I value nurturing my vault with exclusively my own words and ideas)
+- **Bouncing ideas around:** when I hit a wall in worldbuilding or story development, I'd expose my problem to the LLM and we'd iterate on a solution together; in 90% of the times, they surface the perfect solution from my own notes, usually notes I had totally forgotten about (which is one of the reasons I enjoy polling my vault's LLM so much, and one of the reasons I value nurturing my vault with exclusively my own words and ideas)
 - **Doing research:** ah yes, the most standard use for LLMs: taking over Google (to be clear I still prefer using search engines when I want human-made summaries or videos, but LLMs are great for questions like "what butterfly species are most associated with X and Y traits")
 
 **Things I do NOT ask LLMs to do:**
@@ -27,7 +28,7 @@ They aren't even allowed to write or edit anything in my Obsidian vault. Before 
 
 Anything that isn't covered by these two lists is fully hand-created by me. My world and all of my stories were already in the works way before the advent of AI, and since then their core has not changed at all. I've only been able to work a little faster thanks to LLMs, but all the ideas and execution are, and were always, entirely mine. *Or rather, they belong to whichever dimension I travel to when I sleep, because most of these fun little guys I've met in my dreams, and a lot of the core story beats I first witnessed in my dreams, as well…*
 
-*So the only reason I'm not letting AI create my art is because it sucks?*\
+## So the only reason I'm not letting AI create my art is because it sucks at it?
 **No.** As said above, I've committed to keep my work human-made and that will hold regardless of whether or not AI becomes good at making stories and worlds. I also see no point in art created with no reason behind it; art and stories should exist because they were important enough to their authors for making them real, not to check content creation boxes. Similarly (and I touched on this at the beginning), Orrion, its stories and characters are far too important for me to hand them over and let them be created by a third-party, AI or human.
 
 If it sounds like I used AI in alarming ways like "asking the LLM to do it itself with my guidance", it's just because I'm a nerd and I love to experiment and fully understand my tools before working with them. I'm making sure none of what was created that way gets published, mostly because I see no point in contributing to filling up the internet with low-effort slop. I've stopped these experiments, and set myself some rules for what AI usage I am comfortable keeping in my published works, outlined above. If that amount of usage is still too much for you, feel free to leave and never come back again; I understand people have differing views on this topic, which is why I really wanted to be transparent about it.
@@ -38,4 +39,4 @@ Hopefully, this page has been clear enough for you to decide whether you feel co
 
 If you're leaving, safe travels. If you're staying… enjoy your journey into the purple-hued world of Orrion!
 
-> Sincerely, your Lorewarden ✦
+**Sincerely, your Lorewarden ✦**
